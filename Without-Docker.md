@@ -26,7 +26,7 @@ yarn
 ```
 then:
 ```shell
-yarn build:
+yarn build
 ```
 finally:
 ```shell
