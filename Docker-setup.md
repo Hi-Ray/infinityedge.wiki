@@ -1,5 +1,5 @@
 ## If using samba
-Fill out the environment variables in the `docker-compose.yml`
+Fill out the environment variables in the [`docker-compose.yml`](https://github.com/Hi-Ray/infinityedge/blob/master/docker-compose.yml)
 ```shell
 docker-compose up -d
 ```
