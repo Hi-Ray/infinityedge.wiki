@@ -11,4 +11,4 @@ This wiki will provide documentation on how to get started and how to setup infi
 - [Without Samba](https://github.com/Hi-Ray/infinityedge/wiki/Without-Docker#without-samba)
 
 [FAQ](https://github.com/Hi-Ray/infinityedge/wiki/FAQ)
-[Why Samba?](https://github.com/Hi-Ray/infinityedge/wiki/FAQ#why-samba)
+- [Why Samba?](https://github.com/Hi-Ray/infinityedge/wiki/FAQ#why-samba)
