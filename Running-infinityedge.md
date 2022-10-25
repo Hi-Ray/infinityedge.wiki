@@ -1,5 +1,7 @@
 Infinityedge is made to run simply. By default all events will download into the events folder.
 
+You will need to download the repository to a local folder.
+
 ## Docker
 You can simply run
 ```bash
