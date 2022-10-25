@@ -1,5 +1,7 @@
 Samba will be used to copy all the events into a remote server under the events/{year}/ folder.
 
+This is used to copy downloaded files to the remote Universe CommunityDragon server.
+
 If you do not do this setup all downloads will download to the events folder locally.
 
 ### Environment Setup:
